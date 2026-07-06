@@ -1,0 +1,158 @@
+[
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-academic-suite",
+    "path": "skills/research/nature-academic-suite/SKILL.md",
+    "description": "Complete suite for Nature-style academic work: search, citation, writing, figures, responses, and more."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-academic-search",
+    "path": "skills/nature-academic-search/SKILL.md",
+    "description": "Multi-source literature search, citation verification, MeSH search strategy, citation file management (.nbib/.ris/.bib conversion), and reference management (BibTeX, related articles, ID conversion) via MCP tools (PubMed, CrossRef, arXiv). Use when the user needs coordinated multi-step literature workflows beyond a single MCP call."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-citation",
+    "path": "skills/nature-citation/SKILL.md",
+    "description": "Add strict Nature/CNS citations to manuscript text by splitting long passages into citable segments, searching only accepted flagship and subjournal titles from Nature Portfolio, the AAAS Science family, and Cell Press, filtering by publication time range, and exporting one reference-manager-ready output by default. Use this skill whenever the user asks to input text and automatically get references, add citations to a paragraph/manuscript, find Nature-series or CNS support for statements, create text-to-reference correspondence, \"分段引用\", \"自动给出引用\", \"Nature系列引用\", \"CNS及子刊\", \"支撑文献\", \"补引用\", \"找引用\", or export EndNote/RIS/ENW/Zotero RDF."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-data",
+    "path": "skills/nature-data/SKILL.md",
+    "description": "Prepare, audit, or revise Nature-ready Data Availability statements, data repository plans, dataset citations, and FAIR metadata checklists for manuscripts. Use when the user asks about Nature data availability, research data sharing, repository selection, accession numbers, restricted or sensitive data, source data, supplementary datasets, DataCite-style dataset references, FAIR metadata for academic publication, or Chinese-to-English data availability wording for Chinese-speaking authors preparing Nature-family submissions."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-figure",
+    "path": "skills/nature-figure/SKILL.md",
+    "description": "Submission-grade Nature/high-impact journal figure workflow for Python or R. Use whenever the user asks to create, revise, audit, or polish manuscript figures, multi-panel scientific plots, figures4papers-style matplotlib plots, or journal-ready SVG/PDF/TIFF outputs, especially for Nature-family or other high-impact journals. Before plotting, define the figure's conclusion, evidence logic, export needs, and review risks. If the user has not chosen Python or R, ask \"Python or R?\" and stop. Use only the selected backend for figure generation, previewing, exporting, and QA. Supports matplotlib/seaborn and ggplot2/patchwork/ComplexHeatmap. Not for dashboards or Illustrator/Figma-first infographics."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-paper2ppt",
+    "path": "skills/nature-paper2ppt/SKILL.md",
+    "description": "Build a complete but efficient Nature-style Chinese PPTX presentation from a scientific paper, preprint, PDF, article text, abstract, figure legends, or reading notes. Use this skill whenever the user asks to make slides/PPT/PPTX for journal club, group meeting, paper sharing, thesis seminar, lab meeting, department report, or academic presentation from a research paper, not only medical papers. It identifies the paper type and argument, selects only the figures needed for the story, writes Chinese slide content and speaker notes, creates the actual .pptx deck, and performs lightweight verification with cross-platform Python tooling by default."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-polishing",
+    "path": "skills/nature-polishing/SKILL.md",
+    "description": "Polish, restructure, or translate academic prose into Nature-leaning English using writing-strategy principles, curated Nature/Nature Communications article patterns, and phrase-level support from Academic Phrasebank. Use whenever the user asks to polish a manuscript paragraph, abstract, introduction, results, discussion, conclusion, title, methods section, or Chinese academic draft for publication-quality English."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-reader",
+    "path": "skills/nature-reader/SKILL.md",
+    "description": "Build full-paper Chinese-English side-by-side, figure/table-aware, source-grounded Markdown readers for journal or conference papers from PDF, DOI, arXiv, publisher HTML, or pasted text. Use whenever the user asks to translate or read a paper, make 中英文对照/原文对照/全文翻译解读, extract figures or tables into the right positions, preserve figure/table placement near relevant prose, or keep exact source anchors for every block. This skill must not degrade into a summary-only output unless the user explicitly asks for a summary."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-response",
+    "path": "skills/nature-response/SKILL.md",
+    "description": "Draft, audit, or revise point-by-point reviewer response letters for Nature-family manuscript revisions. Use when the user provides reviewer comments, editor decision letters, revision notes, response drafts, or asks how to respond to major/minor revision requests, rebuttal letters, response to reviewers, peer-review reports, 审稿意见回复, 逐点回复, 修回信, 大修回复, 小修回复, or 如何回复 reviewer."
+  },
+  {
+    "category": "Nature/高水平期刊论文全流程",
+    "name": "nature-writing",
+    "path": "skills/nature-writing/SKILL.md",
+    "description": "Draft, restructure, or plan Nature-style manuscript sections from author-provided claims, results, figures, notes, or Chinese drafts. Use when the user wants to write or rebuild an abstract, introduction, results narrative, discussion, conclusion, title, or full manuscript argument rather than only polish finished prose."
+  },
+  {
+    "category": "文献检索与知识库",
+    "name": "arxiv",
+    "path": "skills/research/arxiv/SKILL.md",
+    "description": "Search arXiv papers by keyword, author, category, or ID."
+  },
+  {
+    "category": "文献检索与知识库",
+    "name": "llm-wiki",
+    "path": "skills/research/llm-wiki/SKILL.md",
+    "description": "Karpathy's LLM Wiki: build/query interlinked markdown KB."
+  },
+  {
+    "category": "文献检索与知识库",
+    "name": "blogwatcher",
+    "path": "skills/research/blogwatcher/SKILL.md",
+    "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool."
+  },
+  {
+    "category": "论文写作与学术工具开发",
+    "name": "research-paper-writing",
+    "path": "skills/research/research-paper-writing/SKILL.md",
+    "description": "Write ML papers for NeurIPS/ICML/ICLR: design→submit."
+  },
+  {
+    "category": "论文写作与学术工具开发",
+    "name": "integrated-academic-cli",
+    "path": "skills/software-development/integrated-academic-cli/SKILL.md",
+    "description": "Build integrated CLI tools for academic paper workflows (search, read, write, cite, figures) with nature-skills patterns and Feishu/Lark integration"
+  },
+  {
+    "category": "论文阅读/OCR/笔记/展示",
+    "name": "ocr-and-documents",
+    "path": "skills/productivity/ocr-and-documents/SKILL.md",
+    "description": "Extract text from PDFs/scans (pymupdf, marker-pdf)."
+  },
+  {
+    "category": "论文阅读/OCR/笔记/展示",
+    "name": "obsidian",
+    "path": "skills/note-taking/obsidian/SKILL.md",
+    "description": "Read, search, create, and edit notes in the Obsidian vault."
+  },
+  {
+    "category": "论文阅读/OCR/笔记/展示",
+    "name": "powerpoint",
+    "path": "skills/productivity/powerpoint/SKILL.md",
+    "description": "Create, read, edit .pptx decks, slides, notes, templates."
+  },
+  {
+    "category": "论文阅读/OCR/笔记/展示",
+    "name": "youtube-content",
+    "path": "skills/media/youtube-content/SKILL.md",
+    "description": "YouTube transcripts to summaries, threads, blogs."
+  },
+  {
+    "category": "论文阅读/OCR/笔记/展示",
+    "name": "manim-video",
+    "path": "skills/creative/manim-video/SKILL.md",
+    "description": "Manim CE animations: 3Blue1Brown math/algo videos."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "mlops-suite",
+    "path": "skills/mlops/mlops-suite/SKILL.md",
+    "description": "Complete suite for MLOps: training, inference, evaluation, deployment, and more."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "evaluating-llms-harness",
+    "path": "skills/mlops/evaluation/lm-evaluation-harness/SKILL.md",
+    "description": "lm-eval-harness: benchmark LLMs (MMLU, GSM8K, etc.)."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "serving-llms-vllm",
+    "path": "skills/mlops/inference/vllm/SKILL.md",
+    "description": "vLLM: high-throughput LLM serving, OpenAI API, quantization."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "segment-anything-model",
+    "path": "skills/mlops/models/segment-anything/SKILL.md",
+    "description": "SAM: zero-shot image segmentation via points, boxes, masks."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "audiocraft-audio-generation",
+    "path": "skills/mlops/models/audiocraft/SKILL.md",
+    "description": "AudioCraft: MusicGen text-to-music, AudioGen text-to-sound."
+  },
+  {
+    "category": "ML/MLOps科研辅助",
+    "name": "jupyter-live-kernel",
+    "path": "skills/data-science/jupyter-live-kernel/SKILL.md",
+    "description": "Iterative Python via live Jupyter kernel (hamelnb)."
+  }
+]

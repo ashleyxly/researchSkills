@@ -1,0 +1,43 @@
+# prcli 配置文件
+
+# 工作目录
+work_dir: .
+
+# arXiv搜索配置
+arxiv:
+  default_query: "cat:cs.CR OR cat:cs.AI OR cat:cs.LG"
+  paper_dir: ./paper
+  last_run_file: ./paper/.last_run
+  keywords:
+    mpc:
+      - "secure multi-party computation"
+      - "multiparty computation"
+      - "MPC"
+      - "secure computation"
+      - "privacy-preserving"
+      - "secret sharing"
+      - "homomorphic encryption"
+      - "zero-knowledge"
+      - "secure training"
+      - "secure inference"
+      - "encrypted training"
+      - "encrypted inference"
+      - "privacy preserving"
+      - "secure AI"
+      - "secure machine learning"
+
+# 飞书配置
+feishu:
+  enabled: true
+  default_chat: "home"
+
+# 阅读配置
+reader:
+  default_language: bilingual
+  extract_figures: true
+  extract_tables: true
+
+# 引用配置
+citation:
+  default_format: bibtex
+  journal_preference: nature
