@@ -1,0 +1,4 @@
+interface:
+  display_name: "从工程项目到论文定稿"
+  short_description: "从项目代码与实验结果提炼证据，完成论证、正文修订和论文定稿"
+  default_prompt: "使用 $project-to-paper，基于项目工程与实验结果，按材料完成程度推进论文写作，形成同版本的论文定稿。"

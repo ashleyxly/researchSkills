@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "project_id": null,
+  "topic": null,
+  "target": null,
+  "manuscript_language": null,
+  "output_dir": null,
+  "source_of_truth": {
+    "manuscript": null,
+    "pdf": null,
+    "code_version": null,
+    "data_version": null,
+    "results_version": null
+  },
+  "execution_scope": {
+    "mode": "authorized_scope",
+    "authorized_rounds": []
+  },
+  "current_round": null,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 1,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 2,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 3,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 4,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 5,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 6,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 7,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 8,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 9,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 10,
+      "status": "not_started",
+      "report": null
+    },
+    {
+      "round": 11,
+      "status": "not_started",
+      "report": null
+    }
+  ],
+  "protected_content": [],
+  "confirmed_facts": [],
+  "artifacts": [],
+  "checks_performed": [],
+  "open_issues": [],
+  "affected_claims": [],
+  "next_action": null
+}

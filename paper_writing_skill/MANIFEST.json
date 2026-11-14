@@ -1,0 +1,207 @@
+{
+  "project": "paper_writing_skill",
+  "version": "1.1.0",
+  "description": "Reusable workflow from project files to a final manuscript.",
+  "rounds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "entrypoint": "README.md",
+  "skill_entrypoint": "skills/project-to-paper/SKILL.md",
+  "contents": [
+    "prompts",
+    "templates",
+    "references",
+    "skills",
+    "codex_result",
+    "web_result",
+    "outputs"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 30,
+      "sha256": "070e0dbe2c1287ad3ecf867cde112defc88bbec970360b64e417d770ee30b6ae"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4081,
+      "sha256": "b8b15ef737be2f1e6af07d2b4593105153d5d89ff8b494fd01dcc9a5e7883803"
+    },
+    {
+      "path": "codex_result/paper_writing_skill_codex.md",
+      "bytes": 1391,
+      "sha256": "6a9bc7f3d68e41878fe265f76589e77e8d007359aba088bb6b04e5883d51247b"
+    },
+    {
+      "path": "outputs/README.md",
+      "bytes": 385,
+      "sha256": "84f7c0fac192a4a1fefb258fb59c4fd860308e1a3c019cb14414ca19c56ec6de"
+    },
+    {
+      "path": "prompts/_system_prompt.md",
+      "bytes": 3257,
+      "sha256": "797a66f8d211a88eb19971eba3617de941cd377d6874e46f9ae2367ad075c5a1"
+    },
+    {
+      "path": "prompts/round0.md",
+      "bytes": 2188,
+      "sha256": "7378e75a110655fbfd4f601f307fad6faf7c5932c8e51ed397e5a76ca794f205"
+    },
+    {
+      "path": "prompts/round1.md",
+      "bytes": 2000,
+      "sha256": "c6c78718e742e91f2c14d5e90b7a781ebc2e90845897beb296c014e74c3b85f2"
+    },
+    {
+      "path": "prompts/round10.md",
+      "bytes": 2059,
+      "sha256": "b2b2c4a6a8c758b90b46098aae111ac249ff41d3a5cd99521aad775a677ebf50"
+    },
+    {
+      "path": "prompts/round11.md",
+      "bytes": 2048,
+      "sha256": "992fd4be3a71d8210e719e812e7238df364986e081a68da00d45abff6e984143"
+    },
+    {
+      "path": "prompts/round2.md",
+      "bytes": 1777,
+      "sha256": "543dbd387c1c79dd494c8dc04934edd50fa09f649c8b3df421047be8ee82c65b"
+    },
+    {
+      "path": "prompts/round3.md",
+      "bytes": 1798,
+      "sha256": "ea0cd1e3b5b267841ff80a94ca4d1bdf728efabc03d46c995d8819ad5113bb94"
+    },
+    {
+      "path": "prompts/round4.md",
+      "bytes": 1958,
+      "sha256": "740809490696c5df7aaa1f39095b7bbaf818e489515c0ded5c3cdc67133ad2a6"
+    },
+    {
+      "path": "prompts/round5.md",
+      "bytes": 2084,
+      "sha256": "6770d183466e4f99ab38cdaec5c8533399fa902ab9defe3baca533379f44fc50"
+    },
+    {
+      "path": "prompts/round6.md",
+      "bytes": 2084,
+      "sha256": "ab9d903462ddd3c419c3a588bf19f61265c276687f7366859dac4811568eb935"
+    },
+    {
+      "path": "prompts/round7.md",
+      "bytes": 1813,
+      "sha256": "d240079e9533b2c827cbd76eccbdfb63e7bdb9ec724108e23b76ca90a4fe32a7"
+    },
+    {
+      "path": "prompts/round8.md",
+      "bytes": 1960,
+      "sha256": "d49cdb7f41821cbdf0000dc151221348f6031ecf7a53097eb0447e8af6db28bb"
+    },
+    {
+      "path": "prompts/round9.md",
+      "bytes": 1918,
+      "sha256": "a07ba66c431d7ec1181e8d8d7f89ecd601285b1c382301d02f09b7202f68e79a"
+    },
+    {
+      "path": "references/examples.md",
+      "bytes": 1833,
+      "sha256": "81952a9bc11c09bcf18399cb1c050a8e1ac2c34e0b903836513c17cd2e9ec715"
+    },
+    {
+      "path": "references/revision_dependencies.md",
+      "bytes": 900,
+      "sha256": "18e389a3dfbc8be891f9a01bec5a09257bd9213991abd5a7f829ecc519c59954"
+    },
+    {
+      "path": "references/skill_mapping.md",
+      "bytes": 1210,
+      "sha256": "ff51352bf02fccd580fee0b49940eba1d82d30796302f785ae671bd4a122f8a8"
+    },
+    {
+      "path": "skills/project-to-paper/SKILL.md",
+      "bytes": 3684,
+      "sha256": "b72a47d5ff80cd692542821b09be47b2afd57404d85bbab6675e1d710ce87d41"
+    },
+    {
+      "path": "skills/project-to-paper/agents/openai.yaml",
+      "bytes": 330,
+      "sha256": "822fe8498550ac4e305b8e26176e619d786f016949a2d15fb74fa65ffb6bb0c2"
+    },
+    {
+      "path": "skills/project-to-paper/references/workflow.md",
+      "bytes": 2767,
+      "sha256": "1f56877156c0662a4251884152c75a1d9c9b60334c535adb4d20b20ec32f2d8d"
+    },
+    {
+      "path": "templates/README.md",
+      "bytes": 1090,
+      "sha256": "5f90a79f0f0299c497a6b667148430b070d05ece7f10c4eedf4d3de010495090"
+    },
+    {
+      "path": "templates/claim_architecture.md",
+      "bytes": 427,
+      "sha256": "43f581b34900549a3d69b0325e9a94ee854ae5d4c8289e6d6e27a49cb2e100bd"
+    },
+    {
+      "path": "templates/claims_evidence.csv",
+      "bytes": 169,
+      "sha256": "638becd21cb472bd293b7f7c4ab3dcbfa4bbd870edbb300cb8ddd2d497a940db"
+    },
+    {
+      "path": "templates/figure_plan.csv",
+      "bytes": 134,
+      "sha256": "a054f4d472430f5587356c564bb4ed389563f3dc0fef3a0d85e7d15e5c2be3e1"
+    },
+    {
+      "path": "templates/file_inventory.csv",
+      "bytes": 104,
+      "sha256": "d596054d6d080ec9c144697b5dc94d86b929b415e0600d13f30015249e8e4b5f"
+    },
+    {
+      "path": "templates/final_checklist.md",
+      "bytes": 1151,
+      "sha256": "088523c743c0b5ab8520f6604625f422dc4ae011825d3a932df9091b0645202f"
+    },
+    {
+      "path": "templates/project_truth.md",
+      "bytes": 624,
+      "sha256": "a5c4e08a1804b2cacf441f3677c7fefa992950db2f96b2e46d2712209f190bb9"
+    },
+    {
+      "path": "templates/revision_log.csv",
+      "bytes": 128,
+      "sha256": "68362754b41677821c24b30d465ddc925cbf583e8767492f71d07e75c934db2f"
+    },
+    {
+      "path": "templates/section_plan.md",
+      "bytes": 229,
+      "sha256": "b4dc10717906867af43be19090c029f004a2d2e6fa77f454986dbde76f25abeb"
+    },
+    {
+      "path": "templates/terminology.csv",
+      "bytes": 97,
+      "sha256": "121738ab34d6ba241540a0f3c42be42a823427162da3e8353930df1fa9c635ac"
+    },
+    {
+      "path": "templates/writing_state.json",
+      "bytes": 1584,
+      "sha256": "84b9f367c70a57f4228e0fb6645220e37404ba8312de680242830bcb30280a1f"
+    },
+    {
+      "path": "web_result/paper_writing_skill_web.md",
+      "bytes": 1104,
+      "sha256": "937da92435b84e412862bfeb14b579a7270cba1124ed47d1e07d4bc9e4537ea5"
+    }
+  ]
+}
