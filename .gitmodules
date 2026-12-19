@@ -1,0 +1,3 @@
+[submodule "PaperFlow"]
+	path = PaperFlow
+	url = https://github.com/Misat0N/PaperFlow.git
